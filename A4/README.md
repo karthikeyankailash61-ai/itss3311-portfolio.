@@ -5,6 +5,6 @@ and answering the prompts.
 
 <img width="1847" height="930" alt="Screenshot 2026-12-09 143642" src="https://github.com/user-attachments/assets/8c1d1b1e-dd33-4079-8dd8-c9635cb413f3" />
 
-Q: Why does it matter whether a function changes the original data or works on a copy?
+Q: Why is it important if a function or systems changes the original data only, or also functions on copies?
 A: Because in many professional settings and more complex systems, the original data is often not changed and a copy is made with the changes. It's important that a 
 function also works on a copy to ensure the versatility of the function and the preservation of the original data.
